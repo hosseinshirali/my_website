@@ -1,9 +1,9 @@
 {
   "repository": "https://github.com/hosseinshirali/My_CV",
-  "commit": null,
-  "base_commit": "c28d9cc5b08e7baeb6f104bdd28b7d263d3cff0a",
-  "source_state": "Local uncommitted CV update on 2026-09-18: Mila visit, confirmed Plasive dates, expected PhD completion early 2027.",
+  "commit": "7b926fcc3cc95dc4563ce4c949892a0a9619c13c",
+  "base_commit": "7b926fcc3cc95dc4563ce4c949892a0a9619c13c",
+  "source_state": "Committed CV on 2026-12-06 (audit round 3): English C1 and grade 110/110 (highest grade), with the CV updates made since 2026-09-18.",
   "source": "output/Hossein_Shirali_Academic_CV.pdf",
   "destination": "public/assets/files/Hossein_Shirali_CV.pdf",
-  "sha256": "e163b2f4099dcafd45e9ae895921ba7ec69f8be5a63130b0d4715aa7a7c819be"
+  "sha256": "470d1e62e23805f0c34946c73b2a300a6519a108a5b51ee8e5fcb7075df4ec36"
 }

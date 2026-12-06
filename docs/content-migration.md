@@ -14,7 +14,7 @@ The accepted CV JSON is the initial factual baseline. Initial website redesign: 
 ## Unresolved claims and conservative choices
 - Plasive dates conflict: old website March–September 2021, CV February–October 2021. Omit the disputed months in the redesign pending user confirmation; retain the year and role.
 - Use the CV's exact degree wording. Do not infer a Computer Science PhD, degree equivalences, or “summa cum laude” from the old website. Retain the approved 110/110 grade.
-- Omit unverified certification claims and IELTS 6.5 / C1 equivalence. Retain CV language levels (English B2, German A2, Persian native).
+- Omit unverified certification claims and IELTS 6.5 / C1 equivalence. Language levels follow the CV: English C1 (Hossein, 6 December 2026; formerly B2), German A2, Persian native.
 - Omit unsupported state-of-the-art, profitability, time-saving, and production-scale claims. Retain evidenced tasks and contributions.
 - Entomoscope 2.0 remains explicitly a preprint. No acceptance or journal status is inferred from working manuscripts.
 - Live LinkedIn was not inspected or modified. It requires a separate factual reconciliation before any public edits.
